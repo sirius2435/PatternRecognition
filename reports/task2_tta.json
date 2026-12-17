@@ -1,0 +1,55 @@
+{
+  "winner": "ten",
+  "validation": {
+    "center": {
+      "views": 1,
+      "correct": 828,
+      "total": 1060,
+      "accuracy": 0.7811320754716982,
+      "fixed": 0,
+      "lost": 0
+    },
+    "flip": {
+      "views": 2,
+      "correct": 827,
+      "total": 1060,
+      "accuracy": 0.780188679245283,
+      "fixed": 11,
+      "lost": 12
+    },
+    "five": {
+      "views": 5,
+      "correct": 825,
+      "total": 1060,
+      "accuracy": 0.7783018867924528,
+      "fixed": 18,
+      "lost": 21
+    },
+    "ten": {
+      "views": 10,
+      "correct": 835,
+      "total": 1060,
+      "accuracy": 0.7877358490566038,
+      "fixed": 24,
+      "lost": 17
+    }
+  },
+  "test": {
+    "center": {
+      "views": 1,
+      "correct": 941,
+      "total": 1191,
+      "accuracy": 0.7900923593618808,
+      "fixed": 0,
+      "lost": 0
+    },
+    "ten": {
+      "views": 10,
+      "correct": 948,
+      "total": 1191,
+      "accuracy": 0.7959697732997482,
+      "fixed": 29,
+      "lost": 22
+    }
+  }
+}
